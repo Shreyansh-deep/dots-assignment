@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-bgGray: #e0e0e0;
+  --color-brand: #3b82f6;
+  /* --size-dropdown: 400px; */
+}
